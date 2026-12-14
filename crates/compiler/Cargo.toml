@@ -42,7 +42,7 @@ ciborium-io = { version = "0.2", features = ["std"] }
 ciborium-ll = { version = "0.2", features = ["std"] }
 
 [target.'cfg(not(target_family = "wasm"))'.dependencies]
-wasmtime = { version = "50", default-features = false, features = ["cranelift", "parallel-compilation", "runtime", "std"] }
+wasmtime = { version = "51", default-features = false, features = ["cranelift", "parallel-compilation", "runtime", "std"] }
 
 [dev-dependencies]
 wat = "1"

@@ -38,7 +38,7 @@ toml = { workspace = true }
 getrandom = "0.4"
 hmac = "0.13"
 sha2 = "0.11"
-notify = "8"
+notify = "9"
 postcard = { workspace = true }
 bumpalo = "3"
 zstd = { workspace = true }
